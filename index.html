@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PromptHub – Discover AI Prompts</title>
+  <link rel="stylesheet" href="style.css">
+  <script>!function(){var t=localStorage.getItem('prompthub_theme')||(window.matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}();</script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-brand">PromptHub</a>
+      <button type="button" class="nav-toggle" aria-label="Open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="upload.html">Upload</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li id="nav-theme"></li>
+        <li id="nav-auth"></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero-title">Discover Powerful AI Prompts</h1>
+        <p class="hero-subtitle">Browse, copy, and share free prompts for image generation, video scripts, coding, trading, marketing, free AI tools, and more.</p>
+        <a href="#prompts" class="btn btn-primary">Browse</a>
+      </div>
+    </section>
+
+    <section id="prompts">
+      <div class="container">
+        <div class="search-section">
+          <input type="search" id="search-input" class="search-bar" placeholder="Search by title or category..." aria-label="Search prompts">
+          <div class="category-filters">
+            <button type="button" class="category-pill active" data-category="All">All</button>
+            <button type="button" class="category-pill" data-category="Image">Image</button>
+            <button type="button" class="category-pill" data-category="Video">Video</button>
+            <button type="button" class="category-pill" data-category="Coding">Coding</button>
+            <button type="button" class="category-pill" data-category="Trading">Trading</button>
+            <button type="button" class="category-pill" data-category="Marketing">Marketing</button>
+            <button type="button" class="category-pill" data-category="YouTube">YouTube</button>
+            <button type="button" class="category-pill" data-category="Free AI">Free AI</button>
+          </div>
+        </div>
+        <div id="prompts-grid" class="prompts-grid">
+          <!-- Filled by script.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>PromptHub © 2026 GWTHM </p>
+      <nav class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Privacy</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="firebase-config.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-auth-compat.js"></script>
+  <script src="db.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
